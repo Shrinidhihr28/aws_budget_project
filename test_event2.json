@@ -1,0 +1,9 @@
+{
+  "Records": [
+    {
+      "Sns": {
+        "Message": "Test AWS Budget Alert from Lambda test"
+      }
+    }
+  ]
+}
